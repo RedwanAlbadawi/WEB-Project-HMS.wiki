@@ -1,8 +1,11 @@
 #Welcome to the WEB-Project-HMS wiki!
 
 ## Hospital Management System
+
 Hospital Management System is used to perform different task 
+
 Hospital Management System helps to perform different task and useful at current situation of covid-19 era.
+
 The main objective of this system is to provide help peoples.Using this online system
 
 
