@@ -31,8 +31,8 @@ The main objective of this system is to provide help peoples.Using this online s
 
 ## Here some Main Features of This system. 
 
-Out Door Patient .
-Indoor Patient.
+### Out Door Patient .
+### Indoor Patient.
 Laboratory Management system .
 Employee Entry.
 Departments.
