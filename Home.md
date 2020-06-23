@@ -33,49 +33,51 @@ The main objective of this system is to provide help peoples.Using this online s
 
 ### Out Door Patient .
 ### Indoor Patient.
-Laboratory Management system .
-Employee Entry.
-Departments.
-Doctors records.
-Complete Patients Records.
-Patient History.
-Medicine Record.
-Leave System.
-Hospital Supportive staff records.
-Hospital Medical Staff Record.
-Hospital Paramedical Staff record.
-complete Nursing Record.
-Pathology Record.
-compete billing.
-Payroll.
-Salary Scale.
-Overall Employee Salary History
-General Settings
-Patient Deposit Register
-OP Register
-Discharge Register
-Follow up visit register
-Patient Diagnostics Details
-Doctors Comments and Recommendations
-Patients Prescription Details
-Patient Transactions
-Patient Transaction Utility
-Medical Record Management
-Inpatient Registration
-Service Master
-Account Head Register
-Expense Master
-Diagnostics Master
-Investigation Master
-Doctor Specialization Master
-Resource Master
-Appointments
-Appointment Visit Register
-Company Profile Settings
-Branch Profile Settings
-User Rights Assignment
-Prescription Template Master
-Expense Charge Setting
+### Laboratory Management system .
+### Employee Entry.
+### Departments.
+### Doctors records.
+### Complete Patients Records.
+### Patient History.
+### Medicine Record.
+### Leave System.
+### Hospital Supportive staff records.
+### Hospital Medical Staff Record.
+### Hospital Paramedical Staff record.
+### complete Nursing Record.
+### Pathology Record.
+### compete billing.
+### Payroll.
+### Salary Scale.
+### Overall Employee Salary History
+### General Settings
+### Patient Deposit Register
+### OP Register
+### Discharge Register
+### Follow up visit register
+### Patient Diagnostics Details
+### Doctors Comments and Recommendations
+### Patients Prescription Details
+### Patient Transactions
+### Patient Transaction Utility
+### Medical Record Management
+### Inpatient Registration
+### Service Master
+### Account Head Register
+### Expense Master
+### Diagnostics Master
+### Investigation Master
+### Doctor Specialization Master
+### Resource Master
+### Appointments
+### Appointment Visit Register
+### Company Profile Settings
+### Branch Profile Settings
+### User Rights Assignment
+### Prescription Template Master
+### Expense Charge Setting
+
+
 # Code Screenshots:
 
 
